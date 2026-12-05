@@ -1,0 +1,6 @@
+.env
+secrets.toml
+*.db
+feedback.csv
+__pycache__/
+.venv/
