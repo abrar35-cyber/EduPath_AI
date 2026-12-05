@@ -1,0 +1,93 @@
+{
+  "BS Computer Science": {
+    "learn": "Learn programming, databases, mathematics and software engineering.",
+    "skills": "Python, AI, web development, projects and GitHub.",
+    "internships": "Build experience through internships and practical projects.",
+    "first_job": "Junior Developer, QA Engineer or AI/ML Intern.",
+    "growth": "Specialization, professional experience and advanced roles."
+  },
+  "BS Artificial Intelligence": {
+    "learn": "Learn machine learning, data structures, mathematics and AI systems.",
+    "skills": "Python, ML libraries, LLM apps, projects and Kaggle.",
+    "internships": "Intern on data or AI teams; build a portfolio of deployed projects.",
+    "first_job": "Junior ML Engineer, Data Analyst or AI Developer.",
+    "growth": "Senior ML/AI roles, research or leadership."
+  },
+  "BS Software Engineering": {
+    "learn": "Learn software design, testing, databases and project management.",
+    "skills": "Web and mobile development, Git, testing, cloud basics.",
+    "internships": "Software house internships and team projects.",
+    "first_job": "Junior Software Engineer or QA Engineer.",
+    "growth": "Senior Engineer, Architect or Engineering Manager."
+  },
+  "BS Data Science": {
+    "learn": "Learn statistics, programming, databases and machine learning.",
+    "skills": "Python, SQL, visualisation, ML and storytelling with data.",
+    "internships": "Data analyst internships and real datasets.",
+    "first_job": "Junior Data Analyst or Data Scientist.",
+    "growth": "Senior Data Scientist, Analytics Lead."
+  },
+  "BS Cyber Security": {
+    "learn": "Learn networks, operating systems, cryptography and security practice.",
+    "skills": "Networking, Linux, ethical hacking basics, security tools.",
+    "internships": "SOC or security-team internships.",
+    "first_job": "Security Analyst or Junior Penetration Tester.",
+    "growth": "Security Engineer, Consultant or CISO track."
+  },
+  "BE Electrical Engineering": {
+    "learn": "Learn circuits, power systems, electronics and control.",
+    "skills": "Circuit design, MATLAB, embedded systems, PEC registration.",
+    "internships": "Internships at power, telecom or electronics companies.",
+    "first_job": "Graduate Engineer or Trainee Engineer.",
+    "growth": "Senior Engineer, Project Manager or specialist roles."
+  },
+  "BE Mechanical Engineering": {
+    "learn": "Learn mechanics, thermodynamics, design and manufacturing.",
+    "skills": "CAD, manufacturing processes, project management, PEC registration.",
+    "internships": "Plant and industry internships.",
+    "first_job": "Graduate Engineer or Management Trainee.",
+    "growth": "Senior Engineer, Plant or Project Manager."
+  },
+  "BE Civil Engineering": {
+    "learn": "Learn structures, construction, surveying and materials.",
+    "skills": "AutoCAD, structural analysis, site management, PEC registration.",
+    "internships": "Construction and consultancy internships.",
+    "first_job": "Site Engineer or Junior Design Engineer.",
+    "growth": "Project Manager, Consultant or contractor."
+  },
+  "MBBS": {
+    "learn": "Learn medical sciences over five years, then clinical rotations.",
+    "skills": "Clinical skills, communication, study discipline.",
+    "internships": "House job (internship) in a teaching hospital.",
+    "first_job": "House Officer, then Medical Officer.",
+    "growth": "Specialization (FCPS/MRCP), consultant or research."
+  },
+  "BDS": {
+    "learn": "Learn dental sciences and clinical dentistry.",
+    "skills": "Clinical skills, patient care, practice management.",
+    "internships": "House job in a dental teaching hospital.",
+    "first_job": "House Officer or Dental Surgeon.",
+    "growth": "Specialization, own clinic or academia."
+  },
+  "BBA": {
+    "learn": "Learn management, marketing, finance and accounting basics.",
+    "skills": "Excel, communication, analytics, internships.",
+    "internships": "Corporate internships in your chosen area.",
+    "first_job": "Management Trainee, Sales or Marketing Executive.",
+    "growth": "Manager, Entrepreneur or MBA route."
+  },
+  "BS Accounting & Finance": {
+    "learn": "Learn accounting, auditing, taxation and finance.",
+    "skills": "Excel, accounting software, ACCA/CA pathway.",
+    "internships": "Audit firm or bank internships.",
+    "first_job": "Audit Associate or Junior Accountant.",
+    "growth": "Senior Accountant, Auditor or Finance Manager."
+  },
+  "BS Economics": {
+    "learn": "Learn economic theory, statistics and policy analysis.",
+    "skills": "Statistics, data analysis, writing, research.",
+    "internships": "Think-tank, bank or research internships.",
+    "first_job": "Research Associate or Analyst.",
+    "growth": "Policy Analyst, Economist or civil-service routes."
+  }
+}

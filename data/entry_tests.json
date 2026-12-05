@@ -1,0 +1,130 @@
+[
+  {
+    "id": "ecat",
+    "name": "ECAT",
+    "conducted_by": "UET (Punjab public engineering universities)",
+    "for_degrees": [
+      "BE Electrical Engineering",
+      "BE Mechanical Engineering",
+      "BE Civil Engineering",
+      "BE Telecommunication Engineering"
+    ],
+    "who": "Students applying to engineering programs at participating universities.",
+    "subjects": [
+      "Mathematics",
+      "Physics",
+      "Chemistry / Computer Science",
+      "English"
+    ],
+    "pattern": "Verify on the official website",
+    "duration": "Verify on the official website",
+    "registration": "Check the official website for dates and registration.",
+    "official_url": "https://uet.edu.pk",
+    "last_verified": null
+  },
+  {
+    "id": "mdcat",
+    "name": "MDCAT",
+    "conducted_by": "PMDC (national medical & dental test)",
+    "for_degrees": [
+      "MBBS",
+      "BDS"
+    ],
+    "who": "Students applying to MBBS or BDS.",
+    "subjects": [
+      "Biology",
+      "Chemistry",
+      "Physics",
+      "English",
+      "Logical Reasoning"
+    ],
+    "pattern": "Verify on the official website",
+    "duration": "Verify on the official website",
+    "registration": "Check the official website for dates and registration.",
+    "official_url": "https://www.pmdc.pk",
+    "last_verified": null
+  },
+  {
+    "id": "net",
+    "name": "NUST NET",
+    "conducted_by": "NUST",
+    "for_degrees": [
+      "BS Computer Science",
+      "BS Software Engineering",
+      "BS Artificial Intelligence",
+      "BE Electrical Engineering",
+      "BE Mechanical Engineering"
+    ],
+    "who": "Students applying to NUST undergraduate programs.",
+    "subjects": [
+      "Varies by program (verify)"
+    ],
+    "pattern": "Verify on the official website",
+    "duration": "Verify on the official website",
+    "registration": "Check the official website for dates and registration.",
+    "official_url": "https://ugadmissions.nust.edu.pk",
+    "last_verified": null
+  },
+  {
+    "id": "fast",
+    "name": "FAST NU Test",
+    "conducted_by": "FAST-NU",
+    "for_degrees": [
+      "BS Computer Science",
+      "BS Software Engineering",
+      "BS Artificial Intelligence",
+      "BS Data Science",
+      "BS Cyber Security",
+      "BBA"
+    ],
+    "who": "Students applying to FAST-NU programs.",
+    "subjects": [
+      "Mathematics",
+      "Analytical reasoning",
+      "English (verify)"
+    ],
+    "pattern": "Verify on the official website",
+    "duration": "Verify on the official website",
+    "registration": "Check the official website for dates and registration.",
+    "official_url": "https://nu.edu.pk",
+    "last_verified": null
+  },
+  {
+    "id": "sat",
+    "name": "SAT",
+    "conducted_by": "College Board",
+    "for_degrees": [
+      "BS Computer Science",
+      "BS Economics",
+      "BS Accounting & Finance",
+      "BBA"
+    ],
+    "who": "Accepted by some universities (e.g. LUMS) and for studying abroad.",
+    "subjects": [
+      "Reading and Writing",
+      "Math"
+    ],
+    "pattern": "Verify on the official website",
+    "duration": "Verify on the official website",
+    "registration": "Check the official website for dates and registration.",
+    "official_url": "https://satsuite.collegeboard.org",
+    "last_verified": null
+  },
+  {
+    "id": "gat",
+    "name": "GAT",
+    "conducted_by": "NTS / HEC-recognised",
+    "for_degrees": [
+      "Postgraduate (MS / MPhil)"
+    ],
+    "who": "Mostly postgraduate admissions. Usually not needed right after Intermediate.",
+    "subjects": [
+      "Verify on official site"
+    ],
+    "pattern": "Verify on the official website",
+    "duration": "Verify on the official website",
+    "registration": "Check the official website for dates and registration.",
+    "official_url": "https://www.nts.org.pk",
+    "last_verified": null
+  }
+]

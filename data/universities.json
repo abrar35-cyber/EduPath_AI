@@ -1,0 +1,811 @@
+[
+  {
+    "id": "nust",
+    "name": "NUST",
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "type": "Public",
+    "official_url": "https://nust.edu.pk",
+    "verified": false,
+    "last_verified": null,
+    "about": "Public university in Islamabad. TODO: add a verified description.",
+    "programs": [
+      {
+        "name": "BS Computer Science",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "NUST NET",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BS Software Engineering",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "NUST NET",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BS Artificial Intelligence",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "NUST NET",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BE Electrical Engineering",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "NUST NET",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BE Mechanical Engineering",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "NUST NET",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BBA",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "NUST NET",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      }
+    ]
+  },
+  {
+    "id": "fast-khi",
+    "name": "FAST-NU (Karachi Campus)",
+    "city": "Karachi",
+    "province": "Sindh",
+    "type": "Private",
+    "official_url": "https://nu.edu.pk",
+    "verified": false,
+    "last_verified": null,
+    "about": "Private university in Karachi. TODO: add a verified description.",
+    "programs": [
+      {
+        "name": "BS Computer Science",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "FAST NU Test",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BS Software Engineering",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "FAST NU Test",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BS Artificial Intelligence",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "FAST NU Test",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BS Data Science",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "FAST NU Test",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BS Cyber Security",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "FAST NU Test",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BBA",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "FAST NU Test",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      }
+    ]
+  },
+  {
+    "id": "fast-lhr",
+    "name": "FAST-NU (Lahore Campus)",
+    "city": "Lahore",
+    "province": "Punjab",
+    "type": "Private",
+    "official_url": "https://nu.edu.pk",
+    "verified": false,
+    "last_verified": null,
+    "about": "Private university in Lahore. TODO: add a verified description.",
+    "programs": [
+      {
+        "name": "BS Computer Science",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "FAST NU Test",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BS Software Engineering",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "FAST NU Test",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BS Artificial Intelligence",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "FAST NU Test",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BS Data Science",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "FAST NU Test",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BS Cyber Security",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "FAST NU Test",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BBA",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "FAST NU Test",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      }
+    ]
+  },
+  {
+    "id": "uet-lhr",
+    "name": "UET Lahore",
+    "city": "Lahore",
+    "province": "Punjab",
+    "type": "Public",
+    "official_url": "https://uet.edu.pk",
+    "verified": false,
+    "last_verified": null,
+    "about": "Public university in Lahore. TODO: add a verified description.",
+    "programs": [
+      {
+        "name": "BE Electrical Engineering",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "ECAT",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BE Mechanical Engineering",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "ECAT",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BE Civil Engineering",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "ECAT",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BS Computer Science",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "ECAT",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      }
+    ]
+  },
+  {
+    "id": "uet-taxila",
+    "name": "UET Taxila",
+    "city": "Taxila",
+    "province": "Punjab",
+    "type": "Public",
+    "official_url": "https://www.uettaxila.edu.pk",
+    "verified": false,
+    "last_verified": null,
+    "about": "Public university in Taxila. TODO: add a verified description.",
+    "programs": [
+      {
+        "name": "BE Mechanical Engineering",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "ECAT",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BE Electrical Engineering",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "ECAT",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BE Telecommunication Engineering",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "ECAT",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BS Computer Science",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "ECAT",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      }
+    ]
+  },
+  {
+    "id": "ned",
+    "name": "NED University of Engineering & Technology",
+    "city": "Karachi",
+    "province": "Sindh",
+    "type": "Public",
+    "official_url": "https://www.neduet.edu.pk",
+    "verified": false,
+    "last_verified": null,
+    "about": "Public university in Karachi. TODO: add a verified description.",
+    "programs": [
+      {
+        "name": "BE Electrical Engineering",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "TODO: verify",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BE Mechanical Engineering",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "TODO: verify",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BE Civil Engineering",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "TODO: verify",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BS Computer Science",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "TODO: verify",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BS Software Engineering",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "TODO: verify",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      }
+    ]
+  },
+  {
+    "id": "uok",
+    "name": "University of Karachi",
+    "city": "Karachi",
+    "province": "Sindh",
+    "type": "Public",
+    "official_url": "https://www.uok.edu.pk",
+    "verified": false,
+    "last_verified": null,
+    "about": "Public university in Karachi. TODO: add a verified description.",
+    "programs": [
+      {
+        "name": "BS Computer Science",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "TODO: verify",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BBA",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "TODO: verify",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BS Economics",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "TODO: verify",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      }
+    ]
+  },
+  {
+    "id": "iba",
+    "name": "IBA Karachi",
+    "city": "Karachi",
+    "province": "Sindh",
+    "type": "Private",
+    "official_url": "https://www.iba.edu.pk",
+    "verified": false,
+    "last_verified": null,
+    "about": "Private university in Karachi. TODO: add a verified description.",
+    "programs": [
+      {
+        "name": "BS Computer Science",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "IBA admission test",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BBA",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "IBA admission test",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BS Accounting & Finance",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "IBA admission test",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BS Economics",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "IBA admission test",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      }
+    ]
+  },
+  {
+    "id": "comsats",
+    "name": "COMSATS University Islamabad",
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "type": "Public",
+    "official_url": "https://www.comsats.edu.pk",
+    "verified": false,
+    "last_verified": null,
+    "about": "Public university in Islamabad. TODO: add a verified description.",
+    "programs": [
+      {
+        "name": "BS Computer Science",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "TODO: verify",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BS Software Engineering",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "TODO: verify",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BS Artificial Intelligence",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "TODO: verify",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BE Electrical Engineering",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "TODO: verify",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BBA",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "TODO: verify",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      }
+    ]
+  },
+  {
+    "id": "usindh",
+    "name": "University of Sindh, Jamshoro",
+    "city": "Jamshoro",
+    "province": "Sindh",
+    "type": "Public",
+    "official_url": "https://www.usindh.edu.pk",
+    "verified": false,
+    "last_verified": null,
+    "about": "Public university in Jamshoro. TODO: add a verified description.",
+    "programs": [
+      {
+        "name": "BS Computer Science",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "TODO: verify",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BS Software Engineering",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "TODO: verify",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BS Information Technology",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "TODO: verify",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BBA",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "TODO: verify",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      }
+    ]
+  },
+  {
+    "id": "muet",
+    "name": "MUET Jamshoro",
+    "city": "Jamshoro",
+    "province": "Sindh",
+    "type": "Public",
+    "official_url": "https://www.muet.edu.pk",
+    "verified": false,
+    "last_verified": null,
+    "about": "Public university in Jamshoro. TODO: add a verified description.",
+    "programs": [
+      {
+        "name": "BE Electrical Engineering",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "TODO: verify",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BE Mechanical Engineering",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "TODO: verify",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BE Civil Engineering",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "TODO: verify",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BS Software Engineering",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "TODO: verify",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      }
+    ]
+  },
+  {
+    "id": "duhs",
+    "name": "Dow University of Health Sciences",
+    "city": "Karachi",
+    "province": "Sindh",
+    "type": "Public",
+    "official_url": "https://www.duhs.edu.pk",
+    "verified": false,
+    "last_verified": null,
+    "about": "Public university in Karachi. TODO: add a verified description.",
+    "programs": [
+      {
+        "name": "MBBS",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "MDCAT",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BDS",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "MDCAT",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      }
+    ]
+  },
+  {
+    "id": "aku",
+    "name": "Aga Khan University",
+    "city": "Karachi",
+    "province": "Sindh",
+    "type": "Private",
+    "official_url": "https://www.aku.edu",
+    "verified": false,
+    "last_verified": null,
+    "about": "Private university in Karachi. TODO: add a verified description.",
+    "programs": [
+      {
+        "name": "MBBS",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "AKU admission test",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      }
+    ]
+  },
+  {
+    "id": "lums",
+    "name": "LUMS",
+    "city": "Lahore",
+    "province": "Punjab",
+    "type": "Private",
+    "official_url": "https://lums.edu.pk",
+    "verified": false,
+    "last_verified": null,
+    "about": "Private university in Lahore. TODO: add a verified description.",
+    "programs": [
+      {
+        "name": "BS Computer Science",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "SAT / LUMS test (verify)",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BS Accounting & Finance",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "SAT / LUMS test (verify)",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      },
+      {
+        "name": "BS Economics",
+        "degree_level": "Undergraduate",
+        "fee_per_year_pkr": null,
+        "entry_test": "SAT / LUMS test (verify)",
+        "eligibility": "TODO: verify",
+        "min_inter_percent": null,
+        "closing_merit_history": [],
+        "deadline": null,
+        "hostel": null
+      }
+    ]
+  }
+]

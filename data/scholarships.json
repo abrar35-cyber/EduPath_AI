@@ -1,0 +1,123 @@
+[
+  {
+    "id": "hec-need",
+    "name": "HEC Need Based Scholarship",
+    "provider": "Higher Education Commission (HEC)",
+    "official_url": "https://www.hec.gov.pk",
+    "need_based": true,
+    "provinces": "All",
+    "degree_levels": [
+      "Undergraduate"
+    ],
+    "gender": null,
+    "min_marks": null,
+    "coverage": "Check official details",
+    "deadline": null,
+    "verified": false,
+    "last_verified": null
+  },
+  {
+    "id": "benazir",
+    "name": "Benazir Undergraduate Scholarship",
+    "provider": "HEC / Government of Pakistan",
+    "official_url": "https://www.hec.gov.pk",
+    "need_based": true,
+    "provinces": "All",
+    "degree_levels": [
+      "Undergraduate"
+    ],
+    "gender": null,
+    "min_marks": null,
+    "coverage": "Check official details",
+    "deadline": null,
+    "verified": false,
+    "last_verified": null
+  },
+  {
+    "id": "peef",
+    "name": "PEEF Scholarship",
+    "provider": "Punjab Educational Endowment Fund",
+    "official_url": "https://www.peef.org.pk",
+    "need_based": true,
+    "provinces": [
+      "Punjab"
+    ],
+    "degree_levels": [
+      "Undergraduate"
+    ],
+    "gender": null,
+    "min_marks": null,
+    "coverage": "Check official details",
+    "deadline": null,
+    "verified": false,
+    "last_verified": null
+  },
+  {
+    "id": "nust-aid",
+    "name": "NUST Financial Assistance",
+    "provider": "NUST",
+    "official_url": "https://nust.edu.pk",
+    "need_based": true,
+    "provinces": "All",
+    "degree_levels": [
+      "Undergraduate"
+    ],
+    "gender": null,
+    "min_marks": null,
+    "coverage": "Check official details",
+    "deadline": null,
+    "verified": false,
+    "last_verified": null
+  },
+  {
+    "id": "lums-nop",
+    "name": "LUMS National Outreach Programme (NOP)",
+    "provider": "LUMS",
+    "official_url": "https://lums.edu.pk",
+    "need_based": true,
+    "provinces": "All",
+    "degree_levels": [
+      "Undergraduate"
+    ],
+    "gender": null,
+    "min_marks": null,
+    "coverage": "Check official details",
+    "deadline": null,
+    "verified": false,
+    "last_verified": null
+  },
+  {
+    "id": "aku-aid",
+    "name": "Aga Khan University Financial Aid",
+    "provider": "Aga Khan University",
+    "official_url": "https://www.aku.edu",
+    "need_based": true,
+    "provinces": "All",
+    "degree_levels": [
+      "Undergraduate"
+    ],
+    "gender": null,
+    "min_marks": null,
+    "coverage": "Check official details",
+    "deadline": null,
+    "verified": false,
+    "last_verified": null
+  },
+  {
+    "id": "merit",
+    "name": "University Merit Scholarships",
+    "provider": "Individual universities",
+    "official_url": null,
+    "need_based": false,
+    "provinces": "All",
+    "degree_levels": [
+      "Undergraduate"
+    ],
+    "gender": null,
+    "min_marks": null,
+    "coverage": "Check official details",
+    "deadline": null,
+    "verified": false,
+    "last_verified": null
+  }
+]

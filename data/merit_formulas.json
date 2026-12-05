@@ -1,0 +1,14 @@
+[
+  {
+    "id": "default",
+    "name": "Generic illustrative formula",
+    "weights": {
+      "matric": 0.1,
+      "inter": 0.4,
+      "test": 0.5
+    },
+    "verified": false,
+    "source_url": null,
+    "note": "TODO: add university-specific entries with official weights and a source_url, then set verified to true."
+  }
+]
