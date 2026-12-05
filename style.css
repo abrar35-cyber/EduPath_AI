@@ -141,7 +141,6 @@ header[data-testid="stHeader"]{background:transparent}
 div[data-testid="stCheckbox"]:has(input:checked) p{text-decoration:line-through;color:#94A3B8!important}
 
 /* ===== Chat UI ===== */
-/* input bar: dark band hatao, pill-style gradient-border bar */
 .stApp [data-testid="stBottom"] > div{background:transparent!important}
 .stApp [data-testid="stChatInput"]{background:#fff!important;border:1.5px solid #BFCBFF!important;border-radius:999px!important;box-shadow:0 10px 28px rgba(91,108,255,.20);padding:4px 8px}
 .stApp [data-testid="stChatInput"] > div,
@@ -151,8 +150,6 @@ div[data-testid="stCheckbox"]:has(input:checked) p{text-decoration:line-through;
 .stApp [data-testid="stChatInput"] textarea::placeholder{color:#94A3B8!important;-webkit-text-fill-color:#94A3B8!important}
 .stApp [data-testid="stChatInputSubmitButton"]{background:var(--g-main)!important;border-radius:50%!important;color:#fff!important}
 .stApp [data-testid="stChatInputSubmitButton"] svg{fill:#fff!important;color:#fff!important}
-
-/* user message = gradient bubble, assistant = white card with teal accent */
 .stApp [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarUser"]){background:linear-gradient(135deg,#0F9D8A,#5B6CFF)!important;border:0!important;box-shadow:0 8px 20px rgba(91,108,255,.25)}
 .stApp [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarUser"]) p,
 .stApp [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarUser"]) li{color:#fff!important}
@@ -160,11 +157,7 @@ div[data-testid="stCheckbox"]:has(input:checked) p{text-decoration:line-through;
 .stApp [data-testid="stChatMessageAvatarUser"]{background:linear-gradient(135deg,#EC4899,#FF8A3D)!important}
 .stApp [data-testid="stChatMessageAvatarAssistant"]{background:linear-gradient(135deg,#5B6CFF,#0F9D8A)!important}
 .stApp [data-testid="stChatMessage"] strong{color:inherit}
-
-/* suggested prompts (container key "prompts") */
 .stApp .st-key-prompts button{background:linear-gradient(135deg,#EAF0FF,#E8FAF6)!important;border:1px solid #CBD8FF!important;justify-content:flex-start;text-align:left}
-
-/* language switch (segmented control) */
 .stApp button[data-testid="stBaseButton-segmented_control"]{background:#fff!important;border:1px solid #D5DEEA!important}
 .stApp button[data-testid="stBaseButton-segmented_control"] p{color:var(--navy)!important}
 .stApp button[data-testid="stBaseButton-segmented_controlActive"]{background:var(--g-main)!important;border:0!important}
