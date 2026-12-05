@@ -122,10 +122,11 @@ def chat():
     c2.button("Clear conversation", icon=":material/delete:", on_click=_clear_chat, use_container_width=True)
     pending = None
     if not S.chat:
-        md('<div class="muted">Suggested prompts</div>')
-        for i, p in enumerate(PROMPTS):
-            if st.button(p, key=f"pp{i}", use_container_width=True):
-                pending = p
+            md('<div class="muted">Suggested prompts</div>')
+        with st.container(key="prompts"):
+            for i, p in enumerate(PROMPTS):
+                if st.button(p, key=f"pp{i}", use_container_width=True):
+                    pending = p
     for i, m in enumerate(S.chat):
         with st.chat_message(m["role"]):
             st.markdown(m["content"])
