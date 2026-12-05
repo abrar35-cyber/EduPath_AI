@@ -108,21 +108,22 @@ def _fb(i):
 
 
 def _set_lang():
-        st.session_state.lang = "ur" if st.session_state.get("chat_lang") == "Roman Urdu" else "en"
+    st.session_state.lang = "ur" if st.session_state.get("chat_lang") == "Roman Urdu" else "en"
+    persist()
 
 
 def chat():
     S = st.session_state
     header("Ask anything about your next step", "Free conversation about education, careers, admissions and scholarships.")
     card('<div class="row" style="justify-content:flex-start;gap:12px"><div class="chip chip-indigo">💬</div>'
-   '<div><b>EduPath AI Chat</b><div class="muted">Answers use our university data. Always verify on official websites.</div></div></div>', "tint-b")
+         '<div><b>EduPath AI Chat</b><div class="muted">Answers use our university data. Always verify on official websites.</div></div></div>', "tint-b")
     c1, c2 = st.columns([2, 1])
     c1.segmented_control("Reply language", ["English", "Roman Urdu"], default="Roman Urdu" if S.lang == "ur" else "English",
                          key="chat_lang", on_change=_set_lang)
     c2.button("Clear conversation", icon=":material/delete:", on_click=_clear_chat, use_container_width=True)
     pending = None
     if not S.chat:
-            md('<div class="muted">Suggested prompts</div>')
+        md('<div class="muted">Suggested prompts</div>')
         with st.container(key="prompts"):
             for i, p in enumerate(PROMPTS):
                 if st.button(p, key=f"pp{i}", use_container_width=True):
@@ -132,7 +133,7 @@ def chat():
             st.markdown(m["content"])
             if m["role"] == "assistant":
                 if m.get("sources"):
-                    st.caption("Sources: " + " · ".join(f"[{s['name']}]({s['url']})" for s in m["sources"]))
+                    st.caption("Sources: " + " · ".join(f"[{x['name']}]({x['url']})" for x in m["sources"]))
                 a, b = st.columns([1, 3])
                 with a.popover("Copy"):
                     st.code(m["content"], language=None)
