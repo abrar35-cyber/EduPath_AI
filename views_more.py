@@ -108,15 +108,17 @@ def _fb(i):
 
 
 def _set_lang():
-    st.session_state.lang = "ur" if st.session_state.chat_lang == "Roman Urdu" else "en"
-    persist()
+        st.session_state.lang = "ur" if st.session_state.get("chat_lang") == "Roman Urdu" else "en"
 
 
 def chat():
     S = st.session_state
     header("Ask anything about your next step", "Free conversation about education, careers, admissions and scholarships.")
+    card('<div class="row" style="justify-content:flex-start;gap:12px"><div class="chip chip-indigo">💬</div>'
+   '<div><b>EduPath AI Chat</b><div class="muted">Answers use our university data. Always verify on official websites.</div></div></div>', "tint-b")
     c1, c2 = st.columns([2, 1])
-    c1.radio("Reply language", ["English", "Roman Urdu"], horizontal=True, key="chat_lang", index=1 if S.lang == "ur" else 0, on_change=_set_lang)
+    c1.segmented_control("Reply language", ["English", "Roman Urdu"], default="Roman Urdu" if S.lang == "ur" else "English",
+                         key="chat_lang", on_change=_set_lang)
     c2.button("Clear conversation", icon=":material/delete:", on_click=_clear_chat, use_container_width=True)
     pending = None
     if not S.chat:
